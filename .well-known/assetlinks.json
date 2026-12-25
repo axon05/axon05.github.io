@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.gleisbuch",
+      "sha256_cert_fingerprints": ["59:F5:8D:BF:D4:84:9C:E1:03:DB:76:F9:0A:7F:02:FD:6A:D5:AB:39:D0:BB:1C:81:41:DA:AC:17:71:62:E3:D3"]
+    }
+  }
+]
